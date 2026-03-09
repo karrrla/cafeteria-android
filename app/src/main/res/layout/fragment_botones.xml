@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Botones de la cafetería"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Los botones permiten ejecutar acciones como pedir una bebida o ver promociones."
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnPedirCafe"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pedir café" />
+
+        <Button
+            android:id="@+id/btnVerPromo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ver promoción"
+            android:layout_marginTop="12dp" />
+
+        <ImageButton
+            android:id="@+id/btnImagenCafe"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_marginTop="16dp"
+            android:src="@android:drawable/ic_menu_camera"
+            android:contentDescription="Botón de imagen"
+            android:background="@android:color/transparent" />
+
+    </LinearLayout>
+</ScrollView>

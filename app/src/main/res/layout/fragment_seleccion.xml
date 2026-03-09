@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Personaliza tu bebida"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estos elementos permiten seleccionar tamaño, extras y tipo de entrega."
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="16dp" />
+
+        <CheckBox
+            android:id="@+id/checkCrema"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agregar crema batida" />
+
+        <CheckBox
+            android:id="@+id/checkChocolate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agregar chocolate" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupTamano"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <RadioButton
+                android:id="@+id/rbChico"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chico" />
+
+            <RadioButton
+                android:id="@+id/rbMediano"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mediano" />
+
+            <RadioButton
+                android:id="@+id/rbGrande"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Grande" />
+        </RadioGroup>
+
+        <Switch
+            android:id="@+id/switchDomicilio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Entrega a domicilio"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/btnVerSeleccion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ver selección"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/tvResultadoSeleccion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Aquí aparecerá tu selección"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>
